@@ -1,0 +1,18 @@
+[
+  {
+    "id": "pat-01",
+    "name": "Marcus Lee",
+    "email": "marcus@example.com",
+    "phone": "+1 555-0182",
+    "address": "12 Maple Street, Seattle, WA",
+    "password": "patient123"
+  },
+  {
+    "id": "pat-02",
+    "name": "Nina Flores",
+    "email": "nina@example.com",
+    "phone": "+1 555-0217",
+    "address": "88 Willow Avenue, Austin, TX",
+    "password": "patient123"
+  }
+]

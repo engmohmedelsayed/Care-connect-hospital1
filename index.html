@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Care Connect Hospital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="site-header">
+      <div class="brand-row">
+        
+        <a class="brand" href="#home">Care Connect</a>
+        <nav class="main-nav" aria-label="Primary navigation">
+          <a href="#home">Home</a>
+          <a href="#doctors">Doctors</a>
+          <a href="#about-section">About</a>
+          <a href="#faq-section">FAQ</a>
+        </nav>
+      </div>
+      <div class="header-actions">
+        <button id="nav-dashboard" class="btn btn-secondary">Dashboard</button>
+        <button id="nav-login" class="btn btn-light">Register</button>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section id="page-home" class="page active">
+        <section class="hero-panel">
+          <div class="hero-copy">
+            <span class="eyebrow">Healthcare at Home</span>
+            <h1>Care Connect Hospital</h1>
+            <p>Delivering quality medical support to patients at home with trusted doctors, seamless booking, and emergency care.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#doctors">Find Doctors</a>
+              <a class="btn btn-secondary" href="#login">Login</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <img class="hero-photo" src="https://img.freepik.com/premium-photo/modern-hospital-building-glass-facade-geometric-architecture-tiered-structure-illuminated-interior-b_1308352-9259.jpg?semt=ais_hybrid" alt="Healthcare support illustration" />
+            <div class="hero-card card-glow">
+              <p class="tag">Trusted Care</p>
+              <h2>24/7 medical appointments and home visits</h2>
+              <p>Schedule visits and connect with qualified doctors without leaving home.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-block" id="about-section">
+          <div class="grid-two">
+            <div>
+              <img class="about-image" src="https://images.pexels.com/photos/7089374/pexels-photo-7089374.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&dpr=1" alt="About Care Connect illustration" style="width: 100%; max-width: 400px; height: auto; border-radius: 8px; margin-bottom: 20px;" />
+              <span class="eyebrow">About Care Connect</span>
+              <h2>Modern healthcare, built for every patient.</h2>
+              <p>We help patients who cannot visit hospitals by providing home medical services, doctor appointments, and urgent emergency support on demand.</p>
+            </div>
+            <div class="info-cards">
+              <div class="info-card">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.Ys2p6rTgcm67obCNomaZeQHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Reliable doctors" style="width: 100%; height: 150px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;" />
+                <h3>Reliable doctors</h3>
+                <p>Verified specialists with availability for home visits and remote consultations.</p>
+              </div>
+              <div class="info-card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.ar_Wm5R6nZU2uNlPDNwMgQHaEc?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Fast booking" style="width: 100%; height: 150px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;" />
+                <h3>Fast booking</h3>
+                <p>Choose a doctor, book a time slot, and get notifications on every update.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-block services-block">
+          <span class="eyebrow">Our Services</span>
+          <h2>Support wherever and whenever you need it.</h2>
+          <div class="service-grid">
+            <article class="service-card">
+              <img src="https://tse4.mm.bing.net/th/id/OIP.rCO0JbRce35iw1ubDTTCwQHaD5?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Home Doctor Visits" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;" />
+              <h3>Home Doctor Visits</h3>
+              <p>Request a qualified physician to visit your home for a medical consultation.</p>
+            </article>
+            <article class="service-card">
+              <img src="https://tse3.mm.bing.net/th/id/OIP.MS1JUVB_8ZlgYWazunSvCgHaDV?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Appointment Booking" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;" />
+              <h3>Appointment Booking</h3>
+              <p>Schedule appointments with specialists based on availability and need.</p>
+            </article>
+            <article class="service-card">
+              <img src="https://img.freepik.com/premium-vector/emergency-vector-trendy-banner_36298-486.jpg?w=1380" alt="Emergency Requests" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;" />
+              <h3>Emergency Requests</h3>
+              <p>Send priority alerts for urgent care, handled immediately by our medical team.</p>
+            </article>
+            <article class="service-card">
+              <img src="https://img.freepik.com/premium-photo/advanced-patient-monitor-modern-icu-realtime-data_1264082-255760.jpg?w=2000" alt="Patient Monitoring" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;" />
+              <h3>Patient Monitoring</h3>
+              <p>Keep track of upcoming visits, treatment history, and provider communication.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-block stats-block">
+          <div class="stat-card">
+            <img src="https://www.questionpro.com/blog/wp-content/uploads/2025/03/patient-satisfaction-scores.jpg" alt="Patient satisfaction" style="width: 100%; height: 120px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;" />
+            <span class="stat-number">98%</span>
+            <p>Patient satisfaction</p>
+          </div>
+          <div class="stat-card">
+            <img src="https://media.istockphoto.com/id/498240727/photo/group-of-medical-doctors.jpg?s=612x612&w=0&k=20&c=vtjZeMPFpmYCDtodAgp7IbPHpHSF6ybl1a1HnTAISRo=" style="width: 100%; height: 120px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;" />
+            <span class="stat-number">450+</span>
+            <p>Doctors available</p>
+          </div>
+          <div class="stat-card">
+            <img src="https://assets.mailshake.com/wp-content/uploads/2021/08/26111733/1142593_Blog-ClientManagement6PitfallstoAvoidOp2_1138x493_080221.jpg" alt="Appointments managed" style="width: 100%; height: 120px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;" />
+            <span class="stat-number">22k</span>
+            <p>Appointments managed</p>
+          </div>
+          <div class="stat-card">
+            <img src="https://dm0qx8t0i9gc9.cloudfront.net/thumbnails/video/qEue9C6/response-time-clock-fast-speed-service-attention-3d-animation_hj9wese6_thumbnail-1080_01.png" alt="Emergency response time" style="width: 100%; height: 120px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;" />
+            <span class="stat-number">12 mins</span>
+            <p>Emergency response time</p>
+          </div>
+        </section>
+
+        <section class="content-block doctor-feature-block">
+          <div class="section-header">
+            <span class="eyebrow">Featured Doctors</span>
+            <h2>Connect with trusted specialists today.</h2>
+          </div>
+          <div id="featured-doctors" class="doctor-grid"></div>
+        </section>
+
+        <section class="content-block testimonials-block">
+          <span class="eyebrow">Testimonials</span>
+          <h2>What patients say about Care Connect</h2>
+          <div class="testimonial-grid">
+            <article class="testimonial-card">
+              <img src="https://tse2.mm.bing.net/th/id/OIP.bPkwYMPT7OcFb51Kq9I0iAAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Anna P." style="width: 60px; height: 60px; border-radius: 50%; margin-bottom: 10px; object-fit: cover;" />
+              <p>"Booking a home visit was effortless, and the doctor arrived right on time. The support team guided us through every step."</p>
+              <strong>– Anna P.</strong>
+            </article>
+            <article class="testimonial-card">
+              <img src="https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&dpr=1" alt="James R." style="width: 60px; height: 60px; border-radius: 50%; margin-bottom: 10px; object-fit: cover;" />
+              <p>"Care Connect helped me find a specialist fast. The dashboard made it easy to manage appointments and follow-ups."</p>
+              <strong>– James R.</strong>
+            </article>
+            <article class="testimonial-card">
+              <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&dpr=1" alt="Priya S." style="width: 60px; height: 60px; border-radius: 50%; margin-bottom: 10px; object-fit: cover;" />
+              <p>"The emergency request feature gave us peace of mind during a critical hour. Doctors responded immediately."</p>
+              <strong>– Priya S.</strong>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-block faq-block" id="faq-section">
+          <span class="eyebrow">FAQ</span>
+          <h2>Frequently asked questions</h2>
+          <div class="faq-grid">
+            <div class="faq-item">
+              <img src="https://images.pexels.com/photos/3769021/pexels-photo-3769021.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&dpr=1" alt="How do I book an appointment" style="width: 100%; height: 150px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;" />
+              <h3>How do I book an appointment?</h3>
+              <p>Register as a patient, search doctors, choose a time slot, and submit your booking. Your appointment status will update in real time.</p>
+            </div>
+            <div class="faq-item">
+              <img src="https://images.pexels.com/photos/4127881/pexels-photo-4127881.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&dpr=1" alt="Can I request a home visit" style="width: 100%; height: 150px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;" />
+              <h3>Can I request a home visit?</h3>
+              <p>Yes. Use the Emergency Request page to request an immediate doctor visit and select the priority level.</p>
+            </div>
+            <div class="faq-item">
+              <img src="https://images.pexels.com/photos/5632398/pexels-photo-5632398.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&dpr=1" alt="How does doctor availability work" style="width: 100%; height: 150px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;" />
+              <h3>How does doctor availability work?</h3>
+              <p>Doctor profiles include availability status and daily time slots. Booking requests are reviewed by the doctor, then accepted or rejected.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-block contact-block">
+          <div class="section-header">
+            <span class="eyebrow">Contact Support</span>
+            <h2>Need help? Our care team is available.</h2>
+          </div>
+          <div class="contact-grid">
+            <div class="contact-card">
+              <img src="https://images.pexels.com/photos/32251893/pexels-photo-32251893.jpeg"  width="1000" height="500" alt=""/>
+              <h3>Customer care</h3>
+              <p>Email: support@careconnect.com</p>
+              <p>Phone: +1 (800) 123-4567</p>
+            </div>
+            <div class="contact-card">
+              <img src="https://images.pexels.com/photos/8376327/pexels-photo-8376327.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&dpr=1" alt="Emergency support" style="width: 100%; height: 150px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;" />
+              <h3>Emergency support</h3>
+              <p>Request a doctor visit instantly through your dashboard.</p>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <section id="page-doctors" class="page">
+        <div class="page-header">
+          <div>
+            <span class="eyebrow">Doctors Directory</span>
+            <h2>Find the right specialist</h2>
+          </div>
+          <div class="search-row">
+            <input id="doctor-search" type="search" placeholder="Search by name, specialization, hospital" />
+            <button class="btn btn-primary" onclick="navigateTo('home')">Return Home</button>
+          </div>
+        </div>
+        <div class="filter-grid">
+          <select id="filter-specialization"><option value="">All Specializations</option></select>
+          <select id="filter-hospital"><option value="">All Hospitals</option></select>
+          <select id="filter-experience"><option value="">Any Experience</option><option value="2">2+ years</option><option value="5">5+ years</option><option value="10">10+ years</option></select>
+          <select id="filter-rating"><option value="">Any Rating</option><option value="4">4+ stars</option><option value="4.5">4.5+ stars</option></select>
+          <label class="filter-availability"><input id="filter-available" type="checkbox" /> Available Today</label>
+        </div>
+        <div id="doctor-card-list" class="doctor-grid"></div>
+      </section>
+
+      <section id="page-login" class="page">
+        <div class="form-shell card-glow">
+          <span class="eyebrow">Welcome Back</span>
+          <h2>Login to Care Connect</h2>
+          <form id="login-form">
+            <div class="form-grid">
+              <label>Role
+                <select id="login-role">
+                  <option value="patient">Patient</option>
+                  <option value="doctor">Doctor</option>
+                </select>
+              </label>
+              <label>Email
+                <input id="login-email" type="email" required placeholder="you@example.com" />
+              </label>
+              <label>Password
+                <input id="login-password" type="password" required placeholder="••••••••" />
+              </label>
+            </div>
+            <button type="submit" class="btn btn-primary">Login</button>
+          </form>
+          <p class="form-foot">New here? <a href="#register">Create an account</a></p>
+        </div>
+      </section>
+
+      <section id="page-register" class="page">
+        <div class="form-shell card-glow">
+          <span class="eyebrow">Join Care Connect</span>
+          <h2>Create your account</h2>
+          <div class="toggle-row">
+            <button id="register-patient-btn" class="toggle-btn active">Patient</button>
+            <button id="register-doctor-btn" class="toggle-btn">Doctor</button>
+          </div>
+          <form id="register-form">
+            <div class="form-grid" id="register-fields"></div>
+            <button type="submit" class="btn btn-primary">Register</button>
+          </form>
+          <p class="form-foot">Already registered? <a href="#login">Login here</a></p>
+        </div>
+      </section>
+
+      <section id="page-dashboard" class="page">
+        <div class="dashboard-shell">
+          <div class="dashboard-header">
+            <div>
+              <span class="eyebrow">Dashboard Overview</span>
+              <h1 id="dashboard-title"></h1>
+              <p id="dashboard-subtitle"></p>
+            </div>
+            <div class="dashboard-actions">
+              <button class="btn btn-light" onclick="navigateTo('appointments')">Appointments</button>
+              <button class="btn btn-secondary" onclick="navigateTo('emergency')">Emergency Requests</button>
+            </div>
+          </div>
+          <div id="dashboard-widgets" class="widget-grid"></div>
+          <div class="dashboard-layout">
+            <section class="dashboard-panel" id="dashboard-main"></section>
+            <aside class="dashboard-side">
+              <div class="panel card-glow">
+                <h3>Notifications</h3>
+                <div id="dashboard-notifications"></div>
+              </div>
+              <div class="panel card-glow">
+                <h3>Quick Actions</h3>
+                <div class="action-grid">
+                  <button class="btn btn-secondary" onclick="navigateTo('doctors')">Browse Doctors</button>
+                  <button class="btn btn-secondary" onclick="navigateTo('emergency')">Emergency Request</button>
+                  <button class="btn btn-secondary" onclick="navigateTo('dashboard')">Refresh</button>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section id="page-doctor-detail" class="page">
+        <div class="detail-shell card-glow">
+          <button class="btn btn-light" onclick="navigateTo('doctors')">Back to Doctors</button>
+          <div id="doctor-detail-card" class="detail-card"></div>
+        </div>
+      </section>
+
+      <section id="page-appointments" class="page">
+        <div class="appointments-shell">
+          <div class="page-header">
+            <div>
+              <span class="eyebrow">Appointments</span>
+              <h2>Manage your schedule</h2>
+            </div>
+          </div>
+          <div id="appointments-content"></div>
+        </div>
+      </section>
+
+      <section id="page-emergency" class="page">
+        <div class="emergency-shell">
+          <div class="page-header">
+            <div>
+              <span class="eyebrow">Emergency Care</span>
+              <h2>Request urgent home medical support</h2>
+            </div>
+          </div>
+          <div id="emergency-content"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <h3>Care Connect Hospital</h3>
+        <p>Delivering modern home healthcare with transparent bookings, emergency support, and doctor-led care management.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#doctors">Doctors</a>
+        <a href="#login">Login</a>
+      </div>
+    </footer>
+  </div>
+
+  <div id="toast-container" aria-live="polite" aria-atomic="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>

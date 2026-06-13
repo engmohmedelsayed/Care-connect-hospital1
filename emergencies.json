@@ -1,0 +1,11 @@
+[
+  {
+    "emergencyId": "emr-001",
+    "patientId": "pat-02",
+    "priority": "High",
+    "address": "88 Willow Avenue, Austin, TX",
+    "emergencyType": "Severe Pain",
+    "notes": "Need immediate home visit, difficulty walking.",
+    "status": "Pending"
+  }
+]
